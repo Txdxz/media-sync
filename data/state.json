@@ -1,5 +1,5 @@
 {
-  "last_run_time": "2026-12-05T17:47:20.933Z",
+  "last_run_time": "2026-12-06T17:41:39.889Z",
   "last_success_time": "2026-12-05T17:47:20.933Z",
   "consecutive_failures": 0,
   "current_source": {
@@ -9,7 +9,7 @@
     "s": "c1kUpJMoUsxqjx4RTQ1FXA",
     "type": "广东广州组播 广东电信",
     "count": 344,
-    "status": "存活2天",
+    "status": "存活3天",
     "update_time": "2026-12-06 00:37:10",
     "tier": {
       "id": 2,
@@ -17,16 +17,16 @@
       "province": "广东",
       "isp": "电信"
     },
-    "last_verified_at": "2026-12-05T17:47:20.933Z"
+    "last_verified_at": "2026-12-06T17:41:39.889Z"
   },
   "last_error": null,
-  "last_check_time": "2026-12-05T17:47:20.933Z",
+  "last_check_time": "2026-12-06T17:41:39.889Z",
   "bad_sources": {
-    "9Xyyj5pz05cdJosctEQxnA|multicast": {
-      "ts": "2026-11-26T18:52:28.714Z",
+    "_Z_9iBbZXzkUGoZS21kYKw|multicast": {
+      "ts": "2026-12-06T17:41:40.920Z",
       "failCount": 1,
-      "ip": "113.248.138.8",
-      "type": "广东广州组播 广东电信",
+      "ip": "110.250.52.58",
+      "type": "山西太原组播 山西电信",
       "reason": "HTTP 429 from /index.php: <h1>访问过于频繁，请稍后再试。</h1>"
     }
   }

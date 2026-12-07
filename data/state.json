@@ -1,33 +1,33 @@
 {
-  "last_run_time": "2026-12-06T17:41:39.889Z",
-  "last_success_time": "2026-12-05T17:47:20.933Z",
+  "last_run_time": "2026-12-07T22:31:47.751Z",
+  "last_success_time": "2026-12-07T22:31:47.751Z",
   "consecutive_failures": 0,
   "current_source": {
-    "ip": "113.244.145.18",
-    "p": "EPTRX_mbfZcDvVBr64nRjA",
+    "ip": "113.138.25.136",
+    "p": "TIuH7xKpBTLmRp2bNYBJlg",
     "t": "multicast",
-    "s": "c1kUpJMoUsxqjx4RTQ1FXA",
-    "type": "广东广州组播 广东电信",
+    "s": "jPhXoYHtBxEh5O6gGvr64w",
+    "type": "广东东莞组播 广东电信",
     "count": 344,
-    "status": "存活3天",
-    "update_time": "2026-12-06 00:37:10",
+    "status": "新上线",
+    "update_time": "2026-12-08 06:31:33",
     "tier": {
       "id": 2,
       "name": "广东 电信 优先源",
       "province": "广东",
       "isp": "电信"
     },
-    "last_verified_at": "2026-12-06T17:41:39.889Z"
+    "last_verified_at": "2026-12-07T22:31:47.751Z"
   },
   "last_error": null,
-  "last_check_time": "2026-12-06T17:41:39.889Z",
+  "last_check_time": "2026-12-07T22:31:47.751Z",
   "bad_sources": {
     "_Z_9iBbZXzkUGoZS21kYKw|multicast": {
-      "ts": "2026-12-06T17:41:40.920Z",
-      "failCount": 1,
+      "ts": "2026-12-07T22:31:48.827Z",
+      "failCount": 2,
       "ip": "110.250.52.58",
       "type": "山西太原组播 山西电信",
-      "reason": "HTTP 429 from /index.php: <h1>访问过于频繁，请稍后再试。</h1>"
+      "reason": "抽样流探测未通过 (测试 2 个，成功 0 个，最低需要 1 个)"
     }
   }
 }

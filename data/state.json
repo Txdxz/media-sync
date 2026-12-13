@@ -1,26 +1,26 @@
 {
-  "last_run_time": "2026-12-12T02:19:59.036Z",
-  "last_success_time": "2026-12-11T02:22:04.948Z",
+  "last_run_time": "2026-12-13T00:55:44.938Z",
+  "last_success_time": "2026-12-13T00:55:44.938Z",
   "consecutive_failures": 0,
   "current_source": {
-    "ip": "113.138.25.136",
-    "p": "TIuH7xKpBTLmRp2bNYBJlg",
+    "ip": "113.139.145.47",
+    "p": "ozxJNWwEj3Wpfr3C2Lewuw",
     "t": "multicast",
-    "s": "jPhXoYHtBxEh5O6gGvr64w",
-    "type": "广东东莞组播 广东电信",
+    "s": "boi6BcF-lhf5kPIkJDRYzw",
+    "type": "广东广州组播 广东电信",
     "count": 344,
-    "status": "存活3天",
-    "update_time": "2026-12-08 06:31:33",
+    "status": "新上线",
+    "update_time": "2026-12-13 08:51:17",
     "tier": {
       "id": 2,
       "name": "广东 电信 优先源",
       "province": "广东",
       "isp": "电信"
     },
-    "last_verified_at": "2026-12-12T02:19:59.036Z"
+    "last_verified_at": "2026-12-13T00:55:44.938Z"
   },
   "last_error": null,
-  "last_check_time": "2026-12-12T02:19:59.036Z",
+  "last_check_time": "2026-12-13T00:55:44.938Z",
   "bad_sources": {
     "_Z_9iBbZXzkUGoZS21kYKw|multicast": {
       "ts": "2026-12-07T22:31:48.827Z",

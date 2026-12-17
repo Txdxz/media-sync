@@ -1,27 +1,27 @@
 {
-  "last_run_time": "2026-12-16T19:19:28.436Z",
-  "last_success_time": "2026-12-16T04:09:55.708Z",
+  "last_run_time": "2026-12-17T15:39:40.488Z",
+  "last_success_time": "2026-12-17T15:39:40.488Z",
   "consecutive_failures": 0,
   "current_source": {
-    "ip": "60.155.72.204",
-    "p": "QEXAk4YxNz4XPugQXz0pSA",
+    "ip": "171.173.79.142",
+    "p": "hW2Zm5wuhn5CdbtoGFZG4Q",
     "t": "multicast",
-    "s": "NckR9lJyurcmD8HiZURqKA",
-    "type": "山西晋中组播 山西联通",
+    "s": "LxuE7A56_Bsl2kkSMSbiDg",
+    "type": "山西太原组播 山西联通",
     "count": 185,
-    "status": "新上线",
-    "update_time": "2026-12-16 11:47:22",
+    "status": "存活5天",
+    "update_time": "2026-12-17 23:34:41",
     "tier": {
-      "id": 5,
-      "name": "山西其他城市联通",
+      "id": 3,
+      "name": "山西太原 山西联通",
       "province": "山西",
-      "city_not": "太原",
+      "city": "太原",
       "isp": "联通"
     },
-    "last_verified_at": "2026-12-16T19:19:28.436Z"
+    "last_verified_at": "2026-12-17T15:39:40.488Z"
   },
   "last_error": null,
-  "last_check_time": "2026-12-16T19:19:28.436Z",
+  "last_check_time": "2026-12-17T15:39:40.488Z",
   "bad_sources": {
     "_sZPlMuXxcU_wpcA47U8qA|multicast": {
       "ts": "2026-12-16T04:09:56.727Z",

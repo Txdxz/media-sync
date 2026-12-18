@@ -1,6 +1,6 @@
 {
-  "last_run_time": "2026-12-17T15:39:40.488Z",
-  "last_success_time": "2026-12-17T15:39:40.488Z",
+  "last_run_time": "2026-12-18T15:39:00.447Z",
+  "last_success_time": "2026-12-18T15:39:00.447Z",
   "consecutive_failures": 0,
   "current_source": {
     "ip": "171.173.79.142",
@@ -9,7 +9,7 @@
     "s": "LxuE7A56_Bsl2kkSMSbiDg",
     "type": "山西太原组播 山西联通",
     "count": 185,
-    "status": "存活5天",
+    "status": "存活6天",
     "update_time": "2026-12-17 23:34:41",
     "tier": {
       "id": 3,
@@ -18,45 +18,17 @@
       "city": "太原",
       "isp": "联通"
     },
-    "last_verified_at": "2026-12-17T15:39:40.488Z"
+    "last_verified_at": "2026-12-18T15:39:00.447Z"
   },
   "last_error": null,
-  "last_check_time": "2026-12-17T15:39:40.488Z",
+  "last_check_time": "2026-12-18T15:39:00.447Z",
   "bad_sources": {
     "_sZPlMuXxcU_wpcA47U8qA|multicast": {
-      "ts": "2026-12-16T04:09:56.727Z",
-      "failCount": 1,
+      "ts": "2026-12-18T15:39:01.994Z",
+      "failCount": 2,
       "ip": "14.85.159.166",
       "type": "广东广州组播 广东电信",
       "reason": "HTTP 429 from /index.php: <h1>访问过于频繁，请稍后再试。</h1>"
-    },
-    "p--ssq8HwiFggjQwkWPDUA|multicast": {
-      "ts": "2026-12-16T19:19:29.589Z",
-      "failCount": 2,
-      "ip": "61.157.228.94",
-      "type": "山西太原组播 山西联通",
-      "reason": "HTTP 429 from /index.php: <h1>访问过于频繁，请稍后再试。</h1>"
-    },
-    "hW2Zm5wuhn5CdbtoGFZG4Q|multicast": {
-      "ts": "2026-12-16T04:09:56.727Z",
-      "failCount": 1,
-      "ip": "171.173.79.142",
-      "type": "山西太原组播 山西联通",
-      "reason": "HTTP 429 from /index.php: <h1>访问过于频繁，请稍后再试。</h1>"
-    },
-    "P7YyKL2UJKkx6coHE3RraQ|multicast": {
-      "ts": "2026-12-16T04:09:56.727Z",
-      "failCount": 1,
-      "ip": "171.66.166.29",
-      "type": "山西运城组播 山西联通",
-      "reason": "抽样流探测未通过 (测试 2 个，成功 0 个，最低需要 1 个)"
-    },
-    "laLOWVRLlkYw6Ism7R8XFQ|multicast": {
-      "ts": "2026-12-16T04:09:56.727Z",
-      "failCount": 1,
-      "ip": "118.157.115.226",
-      "type": "山西忻州组播 山西联通",
-      "reason": "抽样流探测未通过 (测试 2 个，成功 0 个，最低需要 1 个)"
     }
   }
 }

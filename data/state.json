@@ -1,27 +1,26 @@
 {
-  "last_run_time": "2026-12-18T15:39:00.447Z",
-  "last_success_time": "2026-12-18T15:39:00.447Z",
+  "last_run_time": "2026-12-19T14:55:14.540Z",
+  "last_success_time": "2026-12-19T14:55:14.540Z",
   "consecutive_failures": 0,
   "current_source": {
-    "ip": "171.173.79.142",
-    "p": "hW2Zm5wuhn5CdbtoGFZG4Q",
+    "ip": "113.122.146.227",
+    "p": "503Zg6BqsatFBeZA5ydBPQ",
     "t": "multicast",
-    "s": "LxuE7A56_Bsl2kkSMSbiDg",
-    "type": "山西太原组播 山西联通",
-    "count": 185,
-    "status": "存活6天",
-    "update_time": "2026-12-17 23:34:41",
+    "s": "JvLqQPX42ip1HvfpMhldaQ",
+    "type": "广东广州组播 广东电信",
+    "count": 344,
+    "status": "存活2天",
+    "update_time": "2026-12-19 21:01:12",
     "tier": {
-      "id": 3,
-      "name": "山西太原 山西联通",
-      "province": "山西",
-      "city": "太原",
-      "isp": "联通"
+      "id": 2,
+      "name": "广东 电信 优先源",
+      "province": "广东",
+      "isp": "电信"
     },
-    "last_verified_at": "2026-12-18T15:39:00.447Z"
+    "last_verified_at": "2026-12-19T14:55:14.540Z"
   },
   "last_error": null,
-  "last_check_time": "2026-12-18T15:39:00.447Z",
+  "last_check_time": "2026-12-19T14:55:14.540Z",
   "bad_sources": {
     "_sZPlMuXxcU_wpcA47U8qA|multicast": {
       "ts": "2026-12-18T15:39:01.994Z",

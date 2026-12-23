@@ -1,5 +1,5 @@
 {
-  "last_run_time": "2026-12-22T16:31:32.904Z",
+  "last_run_time": "2026-12-23T16:19:28.003Z",
   "last_success_time": "2026-12-22T16:31:32.904Z",
   "consecutive_failures": 0,
   "current_source": {
@@ -9,7 +9,7 @@
     "s": "P9lwkkVbM2nJMsHk0nQ04A",
     "type": "广东广州组播 广东电信",
     "count": 374,
-    "status": "存活4天",
+    "status": "存活5天",
     "update_time": "2026-12-22 00:18:23",
     "tier": {
       "id": 2,
@@ -17,10 +17,10 @@
       "province": "广东",
       "isp": "电信"
     },
-    "last_verified_at": "2026-12-22T16:31:32.904Z"
+    "last_verified_at": "2026-12-23T16:19:28.003Z"
   },
   "last_error": null,
-  "last_check_time": "2026-12-22T16:31:32.904Z",
+  "last_check_time": "2026-12-23T16:19:28.003Z",
   "bad_sources": {
     "_sZPlMuXxcU_wpcA47U8qA|multicast": {
       "ts": "2026-12-18T15:39:01.994Z",
